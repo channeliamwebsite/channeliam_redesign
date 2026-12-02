@@ -1,0 +1,6 @@
+{
+  "name": "Channeliam — More Than News",
+  "description": "Channeliam is a multilingual digital business media platform covering business, ideas, people, entrepreneurship, startups, technology, leadership, and impact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
